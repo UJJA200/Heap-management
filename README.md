@@ -12,7 +12,7 @@ The project thus uses a simple yet efficient technique of **FIRST FIT** of memor
 Clone the project
 
 ```bash
-  git clone https://github.com/Sudh-mandhare/Heap-Management/blob/main/cpl2final.c
+  git clone https://github.com/ujjwal/Heap-Management/blob/main/cpl2final.c
 ```
 
 Go to the project directory
